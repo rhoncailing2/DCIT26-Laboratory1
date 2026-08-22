@@ -76,3 +76,23 @@ ul {
 li strong {
     color: var(--text-light);
 }
+
+/* Feature Addition: Special Grade Stamp Tag */
+header {
+    position: relative;
+}
+
+.stamp-tag {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border: 2px solid var(--jjk-crimson);
+    color: var(--jjk-crimson);
+    font-weight: 900;
+    font-size: 11px;
+    padding: 6px 12px;
+    letter-spacing: 1.5px;
+    transform: rotate(6deg);
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(139, 29, 46, 0.3);
+}
