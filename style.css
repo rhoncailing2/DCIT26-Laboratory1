@@ -1,0 +1,78 @@
+:root {
+    --jjk-dark: #0a0b10;
+    --jjk-navy: #141722;
+    --jjk-crimson: #8b1d2e;
+    --text-light: #f0f0f5;
+    --text-muted: #9a9ea8;
+    --border-dark: #232736;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--jjk-dark);
+    color: var(--text-light);
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+}
+
+header {
+    margin-bottom: 25px;
+    border-bottom: 2px solid var(--jjk-crimson);
+    padding-bottom: 15px;
+}
+
+.badge {
+    background-color: var(--jjk-crimson);
+    color: var(--text-light);
+    font-size: 11px;
+    font-weight: bold;
+    padding: 3px 8px;
+    border-radius: 3px;
+    letter-spacing: 1px;
+}
+
+h1 {
+    color: var(--text-light);
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.card {
+    background-color: var(--jjk-navy);
+    border: 1px solid var(--border-dark);
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: var(--jjk-crimson);
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 20px;
+    line-height: 1.8;
+}
+
+li strong {
+    color: var(--text-light);
+}
