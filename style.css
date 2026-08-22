@@ -82,17 +82,13 @@ header {
     position: relative;
 }
 
-.stamp-tag {
-    position: absolute;
-    top: 0;
-    right: 0;
-    border: 2px solid var(--jjk-crimson);
-    color: var(--jjk-crimson);
-    font-weight: 900;
-    font-size: 11px;
-    padding: 6px 12px;
-    letter-spacing: 1.5px;
-    transform: rotate(6deg);
-    border-radius: 4px;
-    box-shadow: 0 0 10px rgba(139, 29, 46, 0.3);
+/* Feature Addition: Cursed Energy Card Hover Effect */
+.card {
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #7b2cbf;
+    box-shadow: 0 6px 20px rgba(123, 44, 191, 0.35);
 }
